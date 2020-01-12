@@ -1,0 +1,1 @@
+ Before installing the app, please follow these setup instructions first.
