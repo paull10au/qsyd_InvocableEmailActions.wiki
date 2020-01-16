@@ -109,7 +109,7 @@
 				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Frequently-Asked-Questions">FAQ</a>
 			</li>
 			<li>
-				<a href="https://success.salesforce.com/_ui/core/chatter/groups/GroupProfilePage?g=0F93A000000LhvN" rel="nofollow">Ask the Community</a>
+				<a href="https://org62.lightning.force.com/lightning/r/CollaborationGroup/0F930000000LYilCAG/view" rel="nofollow">Ask the Team</a>
 			</li>
 			<li>
 				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/issues">Create an Issue</a>
