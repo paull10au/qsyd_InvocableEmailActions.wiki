@@ -33,7 +33,7 @@
 				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Prerequisites">Prerequisites</a>
 			</li>
 			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Install-Package">Installation</a>
+				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Installation">Installation</a>
 			</li>
 			<li>
 				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Examples">Examples</a>
