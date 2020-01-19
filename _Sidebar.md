@@ -7,17 +7,11 @@
 	</li>
 	<li>
 		<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/About-the-Project">
-			<strong>About the Project</strong>
+			<strong>About</strong>
 		</a>
 		<ul>
 			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/IdeaExchange">IdeaExchange</a>
-			</li>
-			<li>
 				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Features">Features</a>
-			</li>
-			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Sponsoring">Sponsoring</a>
 			</li>
 			<li>
 				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Contributing">Contributing</a>
@@ -39,10 +33,7 @@
 				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Prerequisites">Prerequisites</a>
 			</li>
 			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Install-Package">Install Package</a>
-			</li>
-			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Install-Source-Code">Install Source Code</a>
+				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Install-Package">Installation</a>
 			</li>
 			<li>
 				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Examples">Examples</a>
@@ -53,63 +44,12 @@
 		</ul>
 	</li>
 	<li>
-		<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Sources">
-			<strong>Sources</strong>
-		</a>
-		<ul>
-			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/List-View-Sources">List Views</a>
-			</li>
-			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Report-Sources">Reports</a>
-			</li>
-			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/SOQL-Sources">SOQL Queries</a>
-			</li>
-			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Iterable-Apex-Sources">Iterable Apex</a>
-			</li>
-		</ul>
-	</li>
-	<li>
-		<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Actions">
-			<strong>Actions</strong>
-		</a>
-		<ul>
-			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Process-Builder-Actions">Process Builder</a>
-			</li>
-			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Flow-Actions">Flows</a>
-			</li>
-			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Quick-Action-Actions">Quick Actions</a>
-			</li>
-			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Email-Alert-Actions">Email Alerts</a>
-			</li>
-			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Workflow-Rule-Actions">Worklow Rules</a>
-			</li>
-			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Invocable-Apex-Actions">Invocable Apex</a>
-			</li>
-			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Anonymous-Apex-Actions">Anonymous Apex</a>
-			</li>
-		</ul>
-	</li>
-	
-	<li>
 		<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Support">
 			<strong>Support</strong>
 		</a>
 		<ul>
 			<li>
 				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Frequently-Asked-Questions">FAQ</a>
-			</li>
-			<li>
-				<a href="https://org62.lightning.force.com/lightning/r/CollaborationGroup/0F930000000LYilCAG/view" rel="nofollow">Ask the Team</a>
 			</li>
 			<li>
 				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/issues">Create an Issue</a>
