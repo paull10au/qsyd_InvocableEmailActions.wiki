@@ -1,5 +1,6 @@
-
+<div>
 <img src="https://c1.sfdcstatic.com/content/dam/web/en_us/www/images/marketing-cloud/hub/Getting%20More%20with%20Automated%20Email%20Marketing%20Services/automated-email-marketing-services-1.jpg">
+</div>
 
 <ul>
 	<li>
