@@ -9,7 +9,7 @@
 		</a>
 	</li>
 	<li>
-		<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/About-the-Project">
+		<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/About">
 			<strong>About</strong>
 		</a>
 		<ul>
