@@ -4,7 +4,7 @@ Getting Started</p>
 
 <hr></hr>
 
-- [Prerequisites](../Prerequisites)
+- [Prerequisites](./Prerequisites)
 - [Installation](../Installation)
 - [Examples](../Examples)
 - [Release Notes](../Release-Notes)
