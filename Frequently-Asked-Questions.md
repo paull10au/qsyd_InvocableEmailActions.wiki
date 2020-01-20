@@ -5,10 +5,10 @@ Frequently Asked Questions</p>
 
 <hr></hr>
 
-1. [Does it work in Communities?](#does-it-work-in-communities)
-1. [Does it work in Mobile?](#does-it-work-in-mobile)
-1. [Does it work with Person Accounts?](#does-it-work-with-person-accounts)
-1. [Does it support Internationalisation (i18n)](#does-it-support-internationalisation-i18n)
+- [Does it work in Communities?](#does-it-work-in-communities)
+- [Does it work in Mobile?](#does-it-work-in-mobile)
+- [Does it work with Person Accounts?](#does-it-work-with-person-accounts)
+- [Does it support Internationalisation (i18n)](#does-it-support-internationalisation-i18n)
 
 
 #### Does it work in Communities?
