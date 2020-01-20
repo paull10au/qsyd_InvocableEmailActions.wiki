@@ -39,7 +39,10 @@
 				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Install">Install</a>
 			</li>
 			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Usage-and-Examples">Usage and Examples</a>
+				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Usage">Usage</a>
+			</li>
+<li>
+				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Examples">Examples</a>
 			</li>
 			<li>
 				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Release-Notes">Release Notes</a>
