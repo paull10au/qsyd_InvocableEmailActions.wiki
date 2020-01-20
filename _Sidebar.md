@@ -52,7 +52,7 @@
 		</a>
 		<ul>
 			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Frequently-Asked-Questions">FAQ</a>
+				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Frequently-Asked-Questions">FAQs</a>
 			</li>
 			<li>
 				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/issues">Create an Issue</a>
