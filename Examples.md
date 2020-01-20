@@ -5,4 +5,4 @@ Examples</p>
 
 <hr></hr>
 
-Usage examples, gif, embedded video etc
+Usage examples, gif, 🎥 [Watch the installation video](https://youtu.be/) etc
