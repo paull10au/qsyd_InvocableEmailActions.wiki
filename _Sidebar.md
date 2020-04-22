@@ -17,7 +17,7 @@
 				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Features">Features</a>
 			</li>
 			<li>
-				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Contributing">Contributing</a>
+				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/blob/master/Contributing.MD">Contributing</a>
 			</li>
 			<li>
 				<a href="https://github.com/paull10au/qsyd_InvocableEmailActions/wiki/Acknowledgements">Acknowledgements</a>
